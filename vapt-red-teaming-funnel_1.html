@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VAPT &amp; Red Teaming Services | Network, Web, Cloud, Mobile &amp; Adversary Simulation | Trinity Nexus Technologies</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'Space Grotesk', sans-serif; background-color: #08070b; color: #f1f0f4; }
+  .font-mono { font-family: 'JetBrains Mono', monospace; }
+  ::selection { background: rgba(220,38,38,0.35); color: #fff; }
+  .focus-ring:focus-visible { outline: 2px solid #dc2626; outline-offset: 3px; }
+  details > summary { list-style: none; cursor: pointer; }
+  details > summary::-webkit-details-marker { display: none; }
+  details[open] .chev { transform: rotate(45deg); }
+  .pulse-dot { animation: pulse-dot 2s ease-in-out infinite; }
+  @keyframes pulse-dot { 0%,100%{opacity:1;} 50%{opacity:0.35;} }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body class="antialiased pb-20 md:pb-0">
+
+<!-- ===================== STICKY HEADER ===================== -->
+<header class="sticky top-0 z-50 bg-[#08070b]/95 backdrop-blur-md border-b border-red-900/30">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 flex items-center justify-between h-16 md:h-20">
+    <a href="#" class="flex items-center gap-2 focus-ring rounded">
+      <span class="font-mono text-lg md:text-xl font-bold tracking-tight text-white">TRINITY<span class="text-red-500">_NEXUS</span></span>
+      <span class="hidden md:inline font-mono text-[10px] uppercase tracking-[0.2em] text-zinc-500 border-l border-zinc-700 pl-2 ml-1">VAPT &amp; Red Team Division</span>
+    </a>
+    <div class="hidden md:flex items-center gap-3">
+      <span class="flex items-center gap-2 font-mono text-[11px] uppercase tracking-wider text-red-400">
+        <span class="w-1.5 h-1.5 rounded-full bg-red-500 pulse-dot"></span>
+        Q3 2026 operator capacity limited
+      </span>
+      <a href="#book" class="font-mono text-xs uppercase tracking-[0.15em] bg-red-600 text-white font-semibold px-5 py-2.5 rounded-sm hover:bg-red-500 transition-colors focus-ring">
+        Request Engagement
+      </a>
+    </div>
+    <a href="#book" class="md:hidden font-mono text-[11px] uppercase tracking-wider bg-red-600 text-white font-semibold px-3 py-2 rounded-sm focus-ring">Request</a>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="relative overflow-hidden border-b border-red-900/30">
+  <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,rgba(220,38,38,0.16),transparent_55%)]"></div>
+  <div class="absolute inset-0 bg-[linear-gradient(rgba(99,102,241,0.05)_1px,transparent_1px),linear-gradient(90deg,rgba(99,102,241,0.05)_1px,transparent_1px)] bg-[size:56px_56px]"></div>
+  <div class="relative max-w-6xl mx-auto px-6 lg:px-10 pt-16 pb-16 md:pt-24 md:pb-24 text-center">
+    <p class="font-mono text-xs uppercase tracking-[0.25em] text-red-500 mb-6 inline-flex items-center gap-3 justify-center">
+      <span class="w-8 h-px bg-red-500"></span>
+      Full-Scope VAPT &amp; Human-Led Red Teaming, Under One Roof
+      <span class="w-8 h-px bg-red-500"></span>
+    </p>
+    <h1 class="font-mono text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-[1.05] tracking-tight text-white max-w-4xl mx-auto">
+      Every layer tested. Every finding proven. <span class="text-red-500">Nothing left to a scanner.</span>
+    </h1>
+    <p class="mt-7 text-lg md:text-xl text-zinc-300 max-w-2xl mx-auto leading-relaxed font-sans">
+      From network, web, API, cloud, and mobile VAPT to full adversary simulation — every engagement is manually run and manually validated by senior operators, not handed to a tool. Same team, one report, zero false positives.
+    </p>
+    <div class="mt-10 flex flex-col items-center gap-4">
+      <a href="#book" class="group inline-flex items-center gap-3 bg-red-600 text-white font-semibold px-9 py-5 rounded-sm text-base uppercase tracking-[0.1em] hover:bg-red-500 transition-all focus-ring shadow-[0_0_40px_rgba(220,38,38,0.25)]">
+        Request Your Engagement Scope
+        <span class="transition-transform group-hover:translate-x-1">&rarr;</span>
+      </a>
+      <p class="font-mono text-[11px] uppercase tracking-wider text-zinc-500 font-sans">30-minute scoping call &middot; Fixed price before you commit &middot; Direct with a lead operator</p>
+    </div>
+    <div class="mt-16 pt-8 border-t border-red-900/30 grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl mx-auto">
+      <div><p class="font-mono text-2xl font-bold text-white">7+</p><p class="font-mono text-[10px] uppercase tracking-wider text-zinc-500 mt-1">Attack surfaces covered</p></div>
+      <div><p class="font-mono text-2xl font-bold text-white">0</p><p class="font-mono text-[10px] uppercase tracking-wider text-zinc-500 mt-1">Tolerated false positives</p></div>
+      <div><p class="font-mono text-2xl font-bold text-white">OSCP+</p><p class="font-mono text-[10px] uppercase tracking-wider text-zinc-500 mt-1">Certified operators only</p></div>
+      <div><p class="font-mono text-2xl font-bold text-white">1 Free</p><p class="font-mono text-[10px] uppercase tracking-wider text-zinc-500 mt-1">Retest included, every VAPT</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== AGITATION: THE THREE QUESTIONS ===================== -->
+<section class="max-w-5xl mx-auto px-6 lg:px-10 py-20 md:py-24 text-center">
+  <p class="font-mono text-xs uppercase tracking-[0.25em] text-red-500 mb-4">Before You Scroll Past This</p>
+  <h2 class="font-mono text-3xl md:text-4xl font-bold text-white leading-tight mb-12">
+    Three questions your CFO will ask after an incident.
+  </h2>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-px bg-red-900/20 border border-red-900/20 text-left">
+    <div class="bg-[#08070b] p-8">
+      <p class="font-mono text-red-500 text-sm mb-4">Q1</p>
+      <p class="text-white font-medium text-lg leading-snug font-sans">"Our last report showed no critical findings — how did this happen?"</p>
+      <p class="text-zinc-500 text-sm mt-4 font-sans">Because "no critical findings" usually means no human ever tried to chain the low ones together.</p>
+    </div>
+    <div class="bg-[#08070b] p-8">
+      <p class="font-mono text-red-500 text-sm mb-4">Q2</p>
+      <p class="text-white font-medium text-lg leading-snug font-sans">"Did anyone test what a compromised account could actually reach?"</p>
+      <p class="text-zinc-500 text-sm mt-4 font-sans">Most scans stop at the front door. They never test lateral movement or blast radius.</p>
+    </div>
+    <div class="bg-[#08070b] p-8">
+      <p class="font-mono text-red-500 text-sm mb-4">Q3</p>
+      <p class="text-white font-medium text-lg leading-snug font-sans">"Would our SOC have even noticed before the attacker finished?"</p>
+      <p class="text-zinc-500 text-sm mt-4 font-sans">If you're not sure, your detection stack has never been tested against a live operator.</p>
+    </div>
+  </div>
+  <p class="mt-10 text-zinc-400 max-w-xl mx-auto font-sans">If any of these gave you pause, your environment has never actually been attacked — only scanned. There's a difference, and it's the difference that gets exploited first.</p>
+</section>
+
+<!-- ===================== TWO SERVICE TRACKS ===================== -->
+<section id="tracks" class="border-y border-red-900/30 bg-[#0a090d]">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 md:py-28">
+    <div class="max-w-2xl mb-16">
+      <p class="font-mono text-xs uppercase tracking-[0.25em] text-red-500 mb-4">Two Ways We Test You</p>
+      <h2 class="font-mono text-3xl md:text-4xl font-bold text-white leading-tight">
+        Broad-coverage VAPT to close every known gap. Red Teaming to find the ones you didn't know existed.
+      </h2>
+      <p class="mt-5 text-zinc-400 text-sm leading-relaxed font-sans max-w-2xl">Most clients start with VAPT to establish a clean baseline across their full stack, then move to Red Teaming once that baseline holds. Both are delivered by the same senior operators — never a junior analyst running a template scan.</p>
+    </div>
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-px bg-red-900/20 border border-red-900/20">
+      <div class="bg-[#08070b] p-8 md:p-10">
+        <p class="font-mono text-red-500 text-xs uppercase tracking-wider mb-3">Track A</p>
+        <h3 class="font-mono text-2xl font-bold text-white mb-4">Advanced VAPT</h3>
+        <p class="text-zinc-400 text-sm leading-relaxed font-sans mb-6">Full-stack vulnerability assessment and manual penetration testing, scoped to whichever layers carry your real risk. Not a single scanner report — a manually validated, business-context finding set across every surface you actually run.</p>
+        <ul class="space-y-3 font-sans">
+          <li class="flex items-start gap-3 text-sm text-zinc-300"><span class="text-red-500 font-mono mt-0.5">&#8226;</span>Network &amp; infrastructure VAPT (internal + external)</li>
+          <li class="flex items-start gap-3 text-sm text-zinc-300"><span class="text-red-500 font-mono mt-0.5">&#8226;</span>Web application &amp; API security testing</li>
+          <li class="flex items-start gap-3 text-sm text-zinc-300"><span class="text-red-500 font-mono mt-0.5">&#8226;</span>Mobile application VAPT (Android &amp; iOS)</li>
+          <li class="flex items-start gap-3 text-sm text-zinc-300"><span class="text-red-500 font-mono mt-0.5">&#8226;</span>Cloud configuration &amp; IAM review (AWS, Azure, GCP)</li>
+          <li class="flex items-start gap-3 text-sm text-zinc-300"><span class="text-red-500 font-mono mt-0.5">&#8226;</span>Wireless &amp; network segmentation testing</li>
+          <li class="flex items-start gap-3 text-sm text-zinc-300"><span class="text-red-500 font-mono mt-0.5">&#8226;</span>Source-code-assisted (grey-box) testing on request</li>
+          <li class="flex items-start gap-3 text-sm text-zinc-300"><span class="text-red-500 font-mono mt-0.5">&#8226;</span>Compliance-mapped reporting (ISO 27001, SOC 2, DPDP, PCI-DSS)</li>
+        </ul>
+        <a href="#book" class="inline-flex items-center gap-2 mt-8 text-red-400 text-sm font-mono uppercase tracking-wider hover:text-red-300 transition-colors focus-ring rounded">Scope a VAPT engagement <span>&rarr;</span></a>
+      </div>
+      <div class="bg-[#08070b] p-8 md:p-10">
+        <p class="font-mono text-red-500 text-xs uppercase tracking-wider mb-3">Track B</p>
+        <h3 class="font-mono text-2xl font-bold text-white mb-4">Red Teaming &amp; Adversary Simulation</h3>
+        <p class="text-zinc-400 text-sm leading-relaxed font-sans mb-6">Objective-driven, multi-vector operations that test your people, process, and detection stack together — not layer by layer, but the way a real intrusion actually moves through an organisation.</p>
+        <ul class="space-y-3 font-sans">
+          <li class="flex items-start gap-3 text-sm text-zinc-300"><span class="text-red-500 font-mono mt-0.5">&#8226;</span>Scenario-based simulation against named threat-actor TTPs</li>
+          <li class="flex items-start gap-3 text-sm text-zinc-300"><span class="text-red-500 font-mono mt-0.5">&#8226;</span>Social engineering &amp; phishing pretext campaigns</li>
+          <li class="flex items-start gap-3 text-sm text-zinc-300"><span class="text-red-500 font-mono mt-0.5">&#8226;</span>Physical &amp; badge-access testing where in scope</li>
+          <li class="flex items-start gap-3 text-sm text-zinc-300"><span class="text-red-500 font-mono mt-0.5">&#8226;</span>Lateral movement, privilege escalation &amp; persistence</li>
+          <li class="flex items-start gap-3 text-sm text-zinc-300"><span class="text-red-500 font-mono mt-0.5">&#8226;</span>Live SOC detection &amp; response evaluation</li>
+          <li class="flex items-start gap-3 text-sm text-zinc-300"><span class="text-red-500 font-mono mt-0.5">&#8226;</span>Purple-team debrief cycles with your defenders in the loop</li>
+          <li class="flex items-start gap-3 text-sm text-zinc-300"><span class="text-red-500 font-mono mt-0.5">&#8226;</span>Executive-level blast-radius &amp; business-impact proof</li>
+        </ul>
+        <a href="#book" class="inline-flex items-center gap-2 mt-8 text-red-400 text-sm font-mono uppercase tracking-wider hover:text-red-300 transition-colors focus-ring rounded">Scope a Red Team engagement <span>&rarr;</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== DIFFERENTIATION ===================== -->
+<section class="max-w-6xl mx-auto px-6 lg:px-10 py-20 md:py-28">
+  <div class="max-w-2xl mb-14">
+    <p class="font-mono text-xs uppercase tracking-[0.25em] text-red-500 mb-4">Why Ours Isn't The Same VAPT You've Had Before</p>
+    <h2 class="font-mono text-3xl md:text-4xl font-bold text-white leading-tight">Most VAPT vendors sell you a scan with a signature. We sell you proof.</h2>
+  </div>
+  <div class="overflow-x-auto border border-red-900/30">
+    <table class="w-full text-left border-collapse min-w-[680px]">
+      <thead>
+        <tr class="bg-red-950/20 font-mono text-xs uppercase tracking-wider text-red-400">
+          <th class="px-6 py-4 border-b border-red-900/30 font-medium">What Most Vendors Do</th>
+          <th class="px-6 py-4 border-b border-red-900/30 font-medium">What Trinity Nexus Does</th>
+        </tr>
+      </thead>
+      <tbody class="text-sm text-zinc-300 font-sans">
+        <tr class="hover:bg-red-950/10 transition-colors">
+          <td class="px-6 py-5 border-b border-red-900/15 text-zinc-400">Junior analysts run the scan; a senior only signs the report</td>
+          <td class="px-6 py-5 border-b border-red-900/15 text-white">Senior, certified operators run every engagement start to finish</td>
+        </tr>
+        <tr class="hover:bg-red-950/10 transition-colors">
+          <td class="px-6 py-5 border-b border-red-900/15 text-zinc-400">Findings are a raw export from Nessus, Burp, or Nmap</td>
+          <td class="px-6 py-5 border-b border-red-900/15 text-white">Every finding is manually re-validated with a working proof-of-concept</td>
+        </tr>
+        <tr class="hover:bg-red-950/10 transition-colors">
+          <td class="px-6 py-5 border-b border-red-900/15 text-zinc-400">Business-logic and workflow abuse are out of scope by default</td>
+          <td class="px-6 py-5 border-b border-red-900/15 text-white">Business-logic testing is included in every VAPT engagement</td>
+        </tr>
+        <tr class="hover:bg-red-950/10 transition-colors">
+          <td class="px-6 py-5 border-b border-red-900/15 text-zinc-400">Retesting is a paid add-on, if offered at all</td>
+          <td class="px-6 py-5 border-b border-red-900/15 text-white">One free retest cycle included with every VAPT report</td>
+        </tr>
+        <tr class="hover:bg-red-950/10 transition-colors">
+          <td class="px-6 py-5 text-zinc-400">A generic PDF template, disconnected from your compliance needs</td>
+          <td class="px-6 py-5 text-white">Findings mapped directly to ISO 27001, SOC 2, DPDP &amp; PCI-DSS controls</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ===================== THE MECHANISM / KILL CHAIN ===================== -->
+<section id="chain" class="border-y border-red-900/30 bg-gradient-to-b from-red-950/10 to-transparent">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 md:py-28">
+    <div class="max-w-2xl mb-16">
+      <p class="font-mono text-xs uppercase tracking-[0.25em] text-red-500 mb-4">The Engagement Kill-Chain</p>
+      <h2 class="font-mono text-3xl md:text-4xl font-bold text-white leading-tight">
+        The same four-phase discipline behind every VAPT and every Red Team operation we run.
+      </h2>
+    </div>
+    <div class="grid grid-cols-1 lg:grid-cols-4 gap-10 lg:gap-6">
+      <div class="relative">
+        <p class="font-mono text-5xl font-bold text-red-500/25">01</p>
+        <h3 class="font-mono text-lg font-semibold text-white mt-4 mb-3">Recon &amp; Attack Surface Mapping</h3>
+        <p class="text-zinc-400 text-sm leading-relaxed font-sans">OSINT and exposed-asset discovery — the same map a real adversary builds before a first touch.</p>
+      </div>
+      <div class="relative">
+        <p class="font-mono text-5xl font-bold text-red-500/25">02</p>
+        <h3 class="font-mono text-lg font-semibold text-white mt-4 mb-3">Manual Exploitation</h3>
+        <p class="text-zinc-400 text-sm leading-relaxed font-sans">Hands-on-keyboard exploitation and business-logic abuse — no auto-generated scan output passed off as findings.</p>
+      </div>
+      <div class="relative">
+        <p class="font-mono text-5xl font-bold text-red-500/25">03</p>
+        <h3 class="font-mono text-lg font-semibold text-white mt-4 mb-3">Lateral Movement &amp; Persistence</h3>
+        <p class="text-zinc-400 text-sm leading-relaxed font-sans">Operators pivot through your environment to demonstrate blast radius and test your detection capability live.</p>
+      </div>
+      <div class="relative">
+        <p class="font-mono text-5xl font-bold text-red-500/25">04</p>
+        <h3 class="font-mono text-lg font-semibold text-white mt-4 mb-3">Impact Proof &amp; Debrief</h3>
+        <p class="text-zinc-400 text-sm leading-relaxed font-sans">A live debrief with proof-of-impact evidence and a remediation plan mapped to real business risk.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== OFFER STACK ===================== -->
+<section class="max-w-6xl mx-auto px-6 lg:px-10 py-20 md:py-28">
+  <div class="text-center max-w-2xl mx-auto mb-14">
+    <p class="font-mono text-xs uppercase tracking-[0.25em] text-red-500 mb-4">What's Included</p>
+    <h2 class="font-mono text-3xl md:text-4xl font-bold text-white leading-tight">Every engagement delivers this — VAPT or Red Team, regardless of tier.</h2>
+  </div>
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-6 max-w-3xl mx-auto font-sans">
+    <div class="flex items-start gap-4">
+      <span class="mt-1 flex-shrink-0 w-6 h-6 rounded-sm bg-red-500/15 border border-red-500/40 flex items-center justify-center text-red-400 text-xs font-mono">&#10003;</span>
+      <p class="text-zinc-300 text-sm leading-relaxed">Full attack-surface map with exposed-asset inventory</p>
+    </div>
+    <div class="flex items-start gap-4">
+      <span class="mt-1 flex-shrink-0 w-6 h-6 rounded-sm bg-red-500/15 border border-red-500/40 flex items-center justify-center text-red-400 text-xs font-mono">&#10003;</span>
+      <p class="text-zinc-300 text-sm leading-relaxed">Manually validated findings with working proof-of-concept</p>
+    </div>
+    <div class="flex items-start gap-4">
+      <span class="mt-1 flex-shrink-0 w-6 h-6 rounded-sm bg-red-500/15 border border-red-500/40 flex items-center justify-center text-red-400 text-xs font-mono">&#10003;</span>
+      <p class="text-zinc-300 text-sm leading-relaxed">Business-logic and workflow-abuse testing as standard</p>
+    </div>
+    <div class="flex items-start gap-4">
+      <span class="mt-1 flex-shrink-0 w-6 h-6 rounded-sm bg-red-500/15 border border-red-500/40 flex items-center justify-center text-red-400 text-xs font-mono">&#10003;</span>
+      <p class="text-zinc-300 text-sm leading-relaxed">One free retest cycle once fixes are deployed</p>
+    </div>
+    <div class="flex items-start gap-4">
+      <span class="mt-1 flex-shrink-0 w-6 h-6 rounded-sm bg-red-500/15 border border-red-500/40 flex items-center justify-center text-red-400 text-xs font-mono">&#10003;</span>
+      <p class="text-zinc-300 text-sm leading-relaxed">Compliance-mapped reporting (ISO 27001, SOC 2, DPDP, PCI-DSS)</p>
+    </div>
+    <div class="flex items-start gap-4">
+      <span class="mt-1 flex-shrink-0 w-6 h-6 rounded-sm bg-red-500/15 border border-red-500/40 flex items-center justify-center text-red-400 text-xs font-mono">&#10003;</span>
+      <p class="text-zinc-300 text-sm leading-relaxed">Prioritised remediation plan mapped to business risk</p>
+    </div>
+    <div class="flex items-start gap-4">
+      <span class="mt-1 flex-shrink-0 w-6 h-6 rounded-sm bg-red-500/15 border border-red-500/40 flex items-center justify-center text-red-400 text-xs font-mono">&#10003;</span>
+      <p class="text-zinc-300 text-sm leading-relaxed">Detection and response evaluation against live tradecraft</p>
+    </div>
+    <div class="flex items-start gap-4">
+      <span class="mt-1 flex-shrink-0 w-6 h-6 rounded-sm bg-red-500/15 border border-red-500/40 flex items-center justify-center text-red-400 text-xs font-mono">&#10003;</span>
+      <p class="text-zinc-300 text-sm leading-relaxed">A single live executive debrief, framed for the board</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== RISK REVERSAL ===================== -->
+<section class="border-y border-red-900/30 bg-red-950/5">
+  <div class="max-w-4xl mx-auto px-6 lg:px-10 py-16 md:py-20 text-center">
+    <p class="font-mono text-xs uppercase tracking-[0.25em] text-red-500 mb-4">The Only Risk Is Waiting</p>
+    <h2 class="font-mono text-2xl md:text-3xl font-bold text-white leading-snug">
+      If the scoping call doesn't identify a realistic attack path your last test missed, it cost you thirty minutes. If it does, you now know before an actual adversary finds it first.
+    </h2>
+  </div>
+</section>
+
+<!-- ===================== OBJECTION / FAQ ===================== -->
+<section class="max-w-3xl mx-auto px-6 lg:px-10 py-20 md:py-28">
+  <p class="font-mono text-xs uppercase tracking-[0.25em] text-red-500 mb-4 text-center">Before You Ask</p>
+  <h2 class="font-mono text-3xl md:text-4xl font-bold text-white leading-tight text-center mb-12">Common objections, answered directly.</h2>
+  <div class="space-y-3 font-sans">
+    <details class="border border-red-900/30 rounded-sm bg-[#0f0d12] group">
+      <summary class="flex items-center justify-between p-5 focus-ring">
+        <span class="text-white font-medium">"We already run quarterly automated scans."</span>
+        <span class="chev font-mono text-red-400 transition-transform">+</span>
+      </summary>
+      <p class="px-5 pb-5 text-zinc-400 text-sm leading-relaxed">Scanners match known signatures. They cannot chain findings, abuse business logic, or test what happens after a foothold. Our VAPT engagements start where your scanner's report ends — and every finding still gets manually validated, whether it's network, web, API, cloud, or mobile.</p>
+    </details>
+    <details class="border border-red-900/30 rounded-sm bg-[#0f0d12] group">
+      <summary class="flex items-center justify-between p-5 focus-ring">
+        <span class="text-white font-medium">"Does VAPT cover our cloud and mobile apps too, or just the network?"</span>
+        <span class="chev font-mono text-red-400 transition-transform">+</span>
+      </summary>
+      <p class="px-5 pb-5 text-zinc-400 text-sm leading-relaxed">Every layer you actually run: internal and external network, web applications, APIs, cloud configuration and IAM, mobile apps on Android and iOS, and wireless where applicable. Scope is set together on the call — you're never paying for coverage you don't need.</p>
+    </details>
+    <details class="border border-red-900/30 rounded-sm bg-[#0f0d12] group">
+      <summary class="flex items-center justify-between p-5 focus-ring">
+        <span class="text-white font-medium">"Won't a live attack simulation risk downtime?"</span>
+        <span class="chev font-mono text-red-400 transition-transform">+</span>
+      </summary>
+      <p class="px-5 pb-5 text-zinc-400 text-sm leading-relaxed">Every engagement runs against agreed rules of engagement, safe-exploitation protocols, and a defined blast-radius boundary — set and signed off with your team before a single test begins.</p>
+    </details>
+    <details class="border border-red-900/30 rounded-sm bg-[#0f0d12] group">
+      <summary class="flex items-center justify-between p-5 focus-ring">
+        <span class="text-white font-medium">"How is Red Team different from VAPT for us?"</span>
+        <span class="chev font-mono text-red-400 transition-transform">+</span>
+      </summary>
+      <p class="px-5 pb-5 text-zinc-400 text-sm leading-relaxed">VAPT systematically finds and validates vulnerabilities across your full stack — it's the baseline every organisation needs, regardless of maturity. Red Team then tests whether your people, process, and detection stack actually catch a determined adversary using them. Most clients run both, in that order. We'll recommend the right starting point on the scoping call.</p>
+    </details>
+    <details class="border border-red-900/30 rounded-sm bg-[#0f0d12] group">
+      <summary class="flex items-center justify-between p-5 focus-ring">
+        <span class="text-white font-medium">"What certifications do your operators actually hold?"</span>
+        <span class="chev font-mono text-red-400 transition-transform">+</span>
+      </summary>
+      <p class="px-5 pb-5 text-zinc-400 text-sm leading-relaxed">Our lead operators hold offensive-security certifications including OSCP-level and above, with direct experience inside healthcare, BFSI, and manufacturing environments — we'll share operator profiles on request before you commit.</p>
+    </details>
+  </div>
+</section>
+
+<!-- ===================== FINAL CTA ===================== -->
+<section id="book" class="relative overflow-hidden border-t border-red-900/30">
+  <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_right,rgba(220,38,38,0.18),transparent_60%)]"></div>
+  <div class="relative max-w-3xl mx-auto px-6 lg:px-10 py-24 md:py-32 text-center">
+    <p class="font-mono text-xs uppercase tracking-[0.25em] text-red-500 mb-4 flex items-center justify-center gap-2">
+      <span class="w-1.5 h-1.5 rounded-full bg-red-500 pulse-dot"></span>
+      Q3 2026 operator capacity is limited to a small number of engagements
+    </p>
+    <h2 class="font-mono text-3xl md:text-5xl font-bold text-white leading-tight">
+      Full-scope VAPT or full adversary simulation — find out which you need first.
+    </h2>
+    <p class="mt-6 text-zinc-400 text-base leading-relaxed max-w-xl mx-auto font-sans">
+      A 30-minute scoping call with a lead operator. Tell us your environment and objectives — we'll recommend the right starting point, tier, and give you a fixed scope, timeline, and price.
+    </p>
+    <a href="mailto:contact@trinitynexus.tech?subject=VAPT%20%2F%20Red%20Team%20-%20Priority%20Engagement%20Request" class="inline-flex items-center gap-3 mt-10 bg-red-600 text-white font-semibold px-9 py-5 rounded-sm text-base uppercase tracking-[0.1em] hover:bg-red-500 transition-all focus-ring shadow-[0_0_40px_rgba(220,38,38,0.25)]">
+      Request Your Engagement Scope
+      <span>&rarr;</span>
+    </a>
+    <p class="mt-5 font-mono text-[11px] uppercase tracking-wider text-zinc-500">Fixed price before commitment &middot; Direct calendar access &middot; NDA available on request</p>
+  </div>
+</section>
+
+<footer class="border-t border-red-900/30">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 py-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+    <div>
+      <span class="font-mono text-lg font-bold text-white">TRINITY<span class="text-red-500">_NEXUS</span></span>
+      <p class="text-zinc-500 text-sm mt-2 max-w-sm leading-relaxed font-sans">Cybersecurity and GRC consulting for CISOs, IT leaders, and founders across healthcare, BFSI, and manufacturing.</p>
+    </div>
+    <div class="font-mono text-xs uppercase tracking-wider text-zinc-500 space-y-2">
+      <p>ISO 27001 &middot; DPDP Act &middot; VAPT &middot; SOC &middot; Cloud Security</p>
+      <p>&copy; 2026 Trinity Nexus Technologies. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== MOBILE STICKY CTA ===================== -->
+<div class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-[#08070b] border-t border-red-900/50 p-3">
+  <a href="#book" class="block text-center bg-red-600 text-white font-semibold py-3.5 rounded-sm text-sm uppercase tracking-[0.1em] focus-ring">
+    Request Your Engagement Scope
+  </a>
+</div>
+
+</body>
+</html>
