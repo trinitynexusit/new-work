@@ -19,6 +19,66 @@
   details > summary::-webkit-details-marker { display: none; }
   details[open] .chev { transform: rotate(45deg); }
   .pulse-dot { animation: pulse-dot 2s ease-in-out infinite; }
+  /* HERO ANIMATIONS */
+
+.cyber-node{
+
+animation:float 5s ease-in-out infinite;
+
+}
+
+.cyber-center{
+
+animation:glow 3s ease-in-out infinite;
+
+}
+
+.cyber-line{
+
+position:absolute;
+
+background:linear-gradient(
+to bottom,
+transparent,
+rgba(52,211,153,.6),
+transparent
+);
+
+}
+
+@keyframes float{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-10px);
+
+}
+
+}
+
+@keyframes glow{
+
+0%,100%{
+
+box-shadow:
+0 0 30px rgba(52,211,153,.2);
+
+}
+
+50%{
+
+box-shadow:
+0 0 80px rgba(52,211,153,.5);
+
+}
+
+}
   @keyframes pulse-dot { 0%,100%{opacity:1;} 50%{opacity:0.35;} }
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 </style>
@@ -47,67 +107,358 @@
 
 <!-- ===================== HERO ===================== -->
 <section class="relative overflow-hidden border-b border-emerald-900/40">
-  <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(16,185,129,0.12),transparent_55%)]"></div>
-  <div class="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.025)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.025)_1px,transparent_1px)] bg-[size:64px_64px]"></div>
-  <div class="relative max-w-6xl mx-auto px-6 lg:px-10 pt-16 pb-16 md:pt-24 md:pb-24 text-center">
-    <p class="font-mono text-xs uppercase tracking-[0.25em] text-emerald-400 mb-6 inline-flex items-center gap-3 justify-center">
-      <span class="w-8 h-px bg-emerald-400"></span>
-      For CISOs, CIOs &amp; Founders in Regulated Industries
-      <span class="w-8 h-px bg-emerald-400"></span>
-    </p>
-    <h1 class="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-medium leading-[1.05] tracking-tight text-white max-w-4xl mx-auto">
-      One unassessed data flow is all the Data Protection Board needs.
-    </h1>
-    <p class="mt-7 text-lg md:text-xl text-zinc-300 max-w-2xl mx-auto leading-relaxed">
-      Every organisation processing personal data in India is now personally exposed under the DPDP Act — whether or not leadership has been told. This assessment tells you exactly where you stand, in writing, before someone else does.
-    </p>
-    <div class="mt-10 flex flex-col items-center gap-4">
-      <a href="#claim" class="group inline-flex items-center gap-3 bg-emerald-400 text-zinc-950 font-semibold px-9 py-5 rounded-sm text-base uppercase tracking-[0.1em] hover:bg-emerald-300 transition-all focus-ring shadow-[0_0_40px_rgba(52,211,153,0.25)]">
-        Claim Your Exposure Assessment
-        <span class="transition-transform group-hover:translate-x-1">&rarr;</span>
-      </a>
-      <p class="font-mono text-[11px] uppercase tracking-wider text-zinc-500">30-minute scoping call &middot; No cost to determine your exposure tier &middot; Direct with a founder-level consultant</p>
-    </div>
-    <div class="mt-16 pt-8 border-t border-emerald-900/30 grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl mx-auto">
-      <div><p class="font-display text-2xl text-white">₹250Cr+</p><p class="font-mono text-[10px] uppercase tracking-wider text-zinc-500 mt-1">Max penalty, per instance</p></div>
-      <div><p class="font-display text-2xl text-white">72 Hrs</p><p class="font-mono text-[10px] uppercase tracking-wider text-zinc-500 mt-1">Breach notification window</p></div>
-      <div><p class="font-display text-2xl text-white">1 in 3</p><p class="font-mono text-[10px] uppercase tracking-wider text-zinc-500 mt-1">Firms with no ROPA on file</p></div>
-      <div><p class="font-display text-2xl text-white">Zero</p><p class="font-mono text-[10px] uppercase tracking-wider text-zinc-500 mt-1">Grace period once enforced</p></div>
-    </div>
-  </div>
+
+<div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(16,185,129,0.12),transparent_55%)]"></div>
+
+<div class="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.025)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.025)_1px,transparent_1px)] bg-[size:64px_64px]"></div>
+
+<div class="relative max-w-7xl mx-auto px-6 lg:px-10 min-h-screen grid lg:grid-cols-[1.1fr_0.9fr] gap-20 items-center">
+
+<!-- LEFT SIDE START -->
+ <div class="flex flex-col justify-center h-full max-w-xl">
+ <p class="font-mono text-xs uppercase tracking-[0.25em] text-emerald-400 mb-6">
+DATA PRIVACY & COMPLIANCE
+</p>
+
+<h1 class="font-display text-5xl md:text-6xl lg:text-7xl leading-[1.05] text-white">
+How Well Does Your Organization Understand Data Privacy?
+</h1>
+
+<p class="mt-8 text-xl text-zinc-300 leading-9 max-w-xl">
+
+Every organization collects personal data from customers, employees, vendors and business partners.
+
+As digital operations grow, organizations often lose visibility into where personal data exists, who can access it, and whether it is adequately protected.
+
+Understanding your privacy posture is the first step toward reducing risk and meeting regulatory obligations.
+
+</p>
+
+<a href="#claim"
+class="inline-flex items-center mt-10 px-10 py-5 bg-emerald-400 text-zinc-950 font-semibold uppercase tracking-wider rounded-sm hover:bg-emerald-300">
+
+Claim Your Exposure Assessment →
+
+</a>
+
+<div class="mt-10">
+
+<p class="font-mono text-xs uppercase tracking-[0.25em] text-emerald-400">
+
+ALIGNED WITH DPDP ACT 2023 &amp; GDPR
+
+</p>
+
+<p class="mt-3 text-zinc-400 max-w-lg">
+
+Understand where personal data exists, how it moves across your business and whether appropriate privacy controls are in place.
+
+</p>
+
+</div>
+
+<div class="grid grid-cols-2 gap-6 mt-12">
+
+<div>
+
+<h3 class="text-3xl font-display text-white">
+₹250Cr+
+</h3>
+
+<p class="text-zinc-500 text-sm">
+Maximum Financial Penalties
+</p>
+
+</div>
+
+<div>
+
+<h3 class="text-3xl font-display text-white">
+72 Hrs
+</h3>
+
+<p class="text-zinc-500 text-sm">
+Breach Notification Window
+</p>
+
+</div>
+<div>
+    <h3 class="text-3xl font-display text-white">50+</h3>
+    <p class="text-zinc-500 text-sm">Privacy Controls Reviewed</p>
+</div>
+
+<div>
+    <h3 class="text-3xl font-display text-white">End-to-End</h3>
+    <p class="text-zinc-500 text-sm">Data Lifecycle Coverage</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- LEFT SIDE END -->
+
+<!-- RIGHT SIDE START -->
+
+<div class="hidden lg:flex justify-center items-center">
+
+<div>
+<div class="relative w-[560px] h-[560px]">
+
+<!-- OUTER GLOW -->
+<div class="absolute inset-0 rounded-full border border-emerald-500/20"></div>
+<div class="absolute inset-8 rounded-full border border-emerald-500/15"></div>
+<div class="absolute inset-20 rounded-full border border-emerald-500/10"></div>
+
+<!-- CENTER -->
+
+<div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">
+
+<div class="cyber-center w-44 h-44 rounded-full bg-emerald-500/10 border border-emerald-400 shadow-[0_0_60px_rgba(52,211,153,.25)] flex flex-col items-center justify-center"> 
+
+<div class="text-5xl mb-2">🛡️</div>
+
+<h3 class="text-emerald-400 font-semibold tracking-wide">
+PERSONAL DATA
+</h3>
+
+</div>
+
+</div>
+
+<!-- TOP -->
+
+<div class="absolute left-1/2 top-3 -translate-x-1/2">
+
+<div class="cyber-node bg-[#0d1512] border border-emerald-900 rounded-xl px-6 py-4 w-52">
+
+<p class="text-emerald-400 text-xs uppercase tracking-widest">
+CUSTOMERS
+</p>
+
+<p class="text-zinc-400 text-sm mt-2">
+Personal Information
+</p>
+
+</div>
+
+</div>
+
+<!-- RIGHT -->
+
+<div class="absolute right-[-10px] top-1/2 -translate-y-1/2">
+
+<div class="cyber-node bg-[#0d1512] border border-emerald-900 rounded-xl px-6 py-4 w-52">
+
+<p class="text-emerald-400 text-xs uppercase tracking-widest">
+CLOUD
+</p>
+
+<p class="text-zinc-400 text-sm mt-2">
+Storage & Backups
+</p>
+
+</div>
+
+</div>
+
+<!-- LEFT -->
+
+<div class="absolute left-[-10px] top-1/2 -translate-y-1/2">
+
+<div class="cyber-node bg-[#0d1512]border border-emerald-900 rounded-xl px-6 py-4 w-52">
+
+<p class="text-emerald-400 text-xs uppercase tracking-widest">
+WEBSITE
+</p>
+
+<p class="text-zinc-400 text-sm mt-2">
+Forms & Cookies
+</p>
+
+</div>
+
+</div>
+
+<!-- BOTTOM -->
+
+<div class="absolute left-1/2 bottom-3 -translate-x-1/2">
+
+<div class="cyber-node bg-[#0d1512] border border-emerald-900 rounded-xl px-6 py-5 w-52">
+
+<svg
+class="w-8 h-8 text-emerald-400 mb-3"
+fill="none"
+stroke="currentColor"
+stroke-width="1.5"
+viewBox="0 0 24 24">
+
+<path
+stroke-linecap="round"
+stroke-linejoin="round"
+d="M17 20h5V4H2v16h5m10 0v-6H7v6m10 0H7"/>
+
+</svg>
+
+<p class="text-emerald-400 text-xs uppercase tracking-widest">
+Third Party
+</p>
+
+<p class="text-zinc-400 text-sm mt-2">
+Analytics, Vendors & Processors
+</p>
+
+</div>
+
+</div>
+
+<!-- CONNECTING LINES -->
+
+<div class="absolute left-1/2 top-[120px] h-28 w-px bg-emerald-500/40 -translate-x-1/2"></div>
+
+<div class="absolute left-[145px] top-1/2 h-px w-32 bg-emerald-500/40"></div>
+
+<div class="absolute right-[145px] top-1/2 h-px w-32 bg-emerald-500/40"></div>
+
+<div class="absolute left-1/2 bottom-[120px] h-28 w-px bg-emerald-500/40 -translate-x-1/2"></div>
+
+</div>
+</div>
+</div>
+</div>
 </section>
 
+<section class="max-w-4xl mx-auto py-24 text-center">
+
+    <p class="text-emerald-400 uppercase tracking-[0.4em] text-xs mb-6">
+       UNDERSTANDING DATA PRIVACY
+    </p>
+
+    <h2 class="text-5xl font-display font-bold mb-10">
+        What is Data Privacy?
+    </h2>
+
+    <div class="space-y-6 text-xl text-zinc-300 leading-relaxed">
+
+        <p>
+          Data privacy is the practice of collecting, processing, storing, sharing, and protecting personal information responsibly.
+
+It ensures that personal data is only used for legitimate purposes, accessed by authorized individuals, and handled in accordance with applicable privacy regulations.
+
+As organizations become increasingly digital, maintaining data privacy has become both a business responsibility and a regulatory requirement.</p>
+    </div>
+    
+
+</section>
 <!-- ===================== AGITATION: THE THREE QUESTIONS ===================== -->
-<section class="max-w-5xl mx-auto px-6 lg:px-10 py-20 md:py-24 text-center">
-  <p class="font-mono text-xs uppercase tracking-[0.25em] text-emerald-400 mb-4">Before You Scroll Past This</p>
-  <h2 class="font-display text-3xl md:text-4xl font-medium text-white leading-tight mb-12">
-    Three questions your board will ask the day something goes wrong.
-  </h2>
-  <div class="grid grid-cols-1 md:grid-cols-3 gap-px bg-emerald-900/30 border border-emerald-900/30 text-left">
-    <div class="bg-[#0a0f0d] p-8">
-      <p class="font-mono text-emerald-500 text-sm mb-4">Q1</p>
-      <p class="text-white font-medium text-lg leading-snug">"Where exactly does customer data live, and who has access to it?"</p>
-      <p class="text-zinc-500 text-sm mt-4">If you can't answer in one sentence, you don't have a data inventory — you have a guess.</p>
+<section class="max-w-7xl mx-auto px-6 lg:px-10 py-20 md:py-24">
+
+  <div class="grid lg:grid-cols-2 gap-20 items-center">
+
+    <!-- LEFT : DIAGRAM -->
+    <div class="hidden lg:flex justify-center">
+
+      <div class="relative w-[520px] h-[520px]">
+
+        <!-- Rings -->
+        <div class="absolute inset-0 rounded-full border border-emerald-500/20"></div>
+        <div class="absolute inset-10 rounded-full border border-emerald-500/15"></div>
+        <div class="absolute inset-20 rounded-full border border-emerald-500/10"></div>
+
+        <!-- Center -->
+        <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">
+
+          <div class="cyber-center w-52 h-52 rounded-full bg-emerald-500/10 border border-emerald-400 flex items-center justify-center flex-col z-20 relative">
+
+            <div class="text-5xl mb-2">⚠️</div>
+
+            <p class="text-emerald-400 font-semibold uppercase">
+              Privacy 
+              Risk
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- TOP -->
+        <div class="absolute left-1/2 top-2 -translate-x-1/2">
+          <div class="cyber-node bg-[#0d1512] border border-emerald-900 rounded-xl px-5 py-4 w-56">
+            <p class="text-emerald-400 text-xs uppercase">Customers</p>
+            <p class="text-zinc-400 text-sm mt-2">Personal Information</p>
+          </div>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="absolute right-[-70px] top-1/2 -translate-y-1/2">
+          <div class="cyber-node bg-[#0d1512] border border-emerald-900 rounded-xl px-5 py-4 w-56">
+            <p class="text-emerald-400 text-xs uppercase">Third Parties</p>
+            <p class="text-zinc-400 text-sm mt-2">Vendors & SaaS</p>
+          </div>
+        </div>
+
+        <!-- LEFT -->
+        <div class="absolute left-[-70px] top-1/2 -translate-y-1/2">
+          <div class="cyber-node bg-[#0d1512] border border-emerald-900 rounded-xl px-5 py-4 w-56">
+            <p class="text-emerald-400 text-xs uppercase">Applications</p>
+            <p class="text-zinc-400 text-sm mt-2">Websites & Forms</p>
+          </div>
+        </div>
+
+        <!-- BOTTOM -->
+        <div class="absolute left-1/2 bottom-2 -translate-x-1/2">
+          <div class="cyber-node bg-[#0d1512] border border-emerald-900 rounded-xl px-5 py-4 w-56">
+            <p class="text-emerald-400 text-xs uppercase">Cloud</p>
+            <p class="text-zinc-400 text-sm mt-2">Storage & Backups</p>
+          </div>
+        </div>
+
+      </div>
+
     </div>
-    <div class="bg-[#0a0f0d] p-8">
-      <p class="font-mono text-emerald-500 text-sm mb-4">Q2</p>
-      <p class="text-white font-medium text-lg leading-snug">"Can we prove valid consent for every processing activity we run?"</p>
-      <p class="text-zinc-500 text-sm mt-4">Most consent flows built pre-2023 fail this test the moment a regulator asks.</p>
+
+    <!-- RIGHT : CONTENT -->
+    <div>
+
+      <p class="font-mono text-xs uppercase tracking-[0.25em] text-emerald-400 mb-4">
+        BEFORE YOU SCROLL PAST THIS
+      </p>
+
+      <h2 class="font-display text-4xl lg:text-5xl text-white leading-tight mb-8">
+        Why Data Privacy Matters
+      </h2>
+
+      <div class="space-y-6 text-lg text-zinc-300 leading-9">
+
+        <p>
+          Every day, organizations collect thousands of pieces of personal information.
+        </p>
+
+        <p>
+          Customer registrations. Employee records. Vendor information. Support tickets. Online payments. Marketing campaigns.
+        </p>
+
+        <p>
+          Each new application, cloud platform, or third-party integration increases the amount of personal data being processed.
+        </p>
+
+        <p>
+          Over time, organizations lose visibility into where personal data exists, who can access it, and how it is being used.
+        </p>
+
+      </div>
+
     </div>
-    <div class="bg-[#0a0f0d] p-8">
-      <p class="font-mono text-emerald-500 text-sm mb-4">Q3</p>
-      <p class="text-white font-medium text-lg leading-snug">"What's our plan for the 72-hour breach notification clock?"</p>
-      <p class="text-zinc-500 text-sm mt-4">If the answer starts with "we'd have to check" — that's the gap this assessment closes.</p>
-    </div>
+
   </div>
-  <p class="mt-10 text-zinc-400 max-w-xl mx-auto">If you hesitated on any of the three, you already know the honest answer. The only real decision left is whether you find out on your own terms — or a regulator's.</p>
+
 </section>
 
 <!-- ===================== THE MECHANISM ===================== -->
 <section id="framework" class="border-y border-emerald-900/40 bg-gradient-to-b from-emerald-950/10 to-transparent">
   <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 md:py-28">
     <div class="max-w-2xl mb-16">
-      <p class="font-mono text-xs uppercase tracking-[0.25em] text-emerald-400 mb-4">The Exposure Assessment Framework</p>
+      <p class="font-mono text-xs uppercase tracking-[0.25em] text-emerald-400 mb-4">What Happens When Data Privacy Is Overlooked?</p>
       <h2 class="font-display text-3xl md:text-4xl font-medium text-white leading-tight">
         A four-stage chain of custody from data discovery to a report your board can act on.
       </h2>
@@ -141,44 +492,145 @@
 <section class="max-w-6xl mx-auto px-6 lg:px-10 py-20 md:py-28">
   <div class="text-center max-w-2xl mx-auto mb-14">
     <p class="font-mono text-xs uppercase tracking-[0.25em] text-emerald-400 mb-4">What's Included</p>
-    <h2 class="font-display text-3xl md:text-4xl font-medium text-white leading-tight">Everything you walk away with — no upsell required to get value.</h2>
+    <h2 class="font-display text-3xl md:text-4xl font-medium text-white leading-tight">What You'll Walk Away With.</h2>
   </div>
-  <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-6 max-w-3xl mx-auto">
-    <div class="flex items-start gap-4">
-      <span class="mt-1 flex-shrink-0 w-6 h-6 rounded-full bg-emerald-400/15 border border-emerald-400/40 flex items-center justify-center text-emerald-400 text-xs font-mono">&#10003;</span>
-      <p class="text-zinc-300 text-sm leading-relaxed">Full data-flow inventory across systems, vendors, and shadow IT</p>
-    </div>
-    <div class="flex items-start gap-4">
-      <span class="mt-1 flex-shrink-0 w-6 h-6 rounded-full bg-emerald-400/15 border border-emerald-400/40 flex items-center justify-center text-emerald-400 text-xs font-mono">&#10003;</span>
-      <p class="text-zinc-300 text-sm leading-relaxed">DPDP &amp; GDPR clause-level gap analysis with severity scoring</p>
-    </div>
-    <div class="flex items-start gap-4">
-      <span class="mt-1 flex-shrink-0 w-6 h-6 rounded-full bg-emerald-400/15 border border-emerald-400/40 flex items-center justify-center text-emerald-400 text-xs font-mono">&#10003;</span>
-      <p class="text-zinc-300 text-sm leading-relaxed">Cross-border transfer risk map with vendor jurisdiction review</p>
-    </div>
-    <div class="flex items-start gap-4">
-      <span class="mt-1 flex-shrink-0 w-6 h-6 rounded-full bg-emerald-400/15 border border-emerald-400/40 flex items-center justify-center text-emerald-400 text-xs font-mono">&#10003;</span>
-      <p class="text-zinc-300 text-sm leading-relaxed">Breach-response readiness check against the 72-hour window</p>
-    </div>
-    <div class="flex items-start gap-4">
-      <span class="mt-1 flex-shrink-0 w-6 h-6 rounded-full bg-emerald-400/15 border border-emerald-400/40 flex items-center justify-center text-emerald-400 text-xs font-mono">&#10003;</span>
-      <p class="text-zinc-300 text-sm leading-relaxed">Cost-tagged remediation roadmap, prioritised by real exposure</p>
-    </div>
-    <div class="flex items-start gap-4">
-      <span class="mt-1 flex-shrink-0 w-6 h-6 rounded-full bg-emerald-400/15 border border-emerald-400/40 flex items-center justify-center text-emerald-400 text-xs font-mono">&#10003;</span>
-      <p class="text-zinc-300 text-sm leading-relaxed">A single boardroom-ready executive summary, presented live</p>
-    </div>
+  <div class="grid lg:grid-cols-2 gap-20 items-center mt-16">
+    <div>
+
+<div class="space-y-7">
+
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full border border-emerald-500 flex items-center justify-center text-emerald-400">✓</div>
+<div>
+<h4 class="text-white font-semibold">Full Data Flow Inventory</h4>
+<p class="text-zinc-400 text-sm">Across systems, vendors and shadow IT.</p>
+</div>
+</div>
+
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full border border-emerald-500 flex items-center justify-center text-emerald-400">✓</div>
+<div>
+<h4 class="text-white font-semibold">DPDP & GDPR Gap Analysis</h4>
+<p class="text-zinc-400 text-sm">Clause level assessment.</p>
+</div>
+</div>
+
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full border border-emerald-500 flex items-center justify-center text-emerald-400">✓</div>
+<div>
+<h4 class="text-white font-semibold">Cross Border Risk Map</h4>
+<p class="text-zinc-400 text-sm">Vendor & transfer review.</p>
+</div>
+</div>
+
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full border border-emerald-500 flex items-center justify-center text-emerald-400">✓</div>
+<div>
+<h4 class="text-white font-semibold">Breach Readiness</h4>
+<p class="text-zinc-400 text-sm">72 hour notification readiness.</p>
+</div>
+</div>
+
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full border border-emerald-500 flex items-center justify-center text-emerald-400">✓</div>
+<div>
+<h4 class="text-white font-semibold">Executive Report</h4>
+<p class="text-zinc-400 text-sm">Board-ready presentation.</p>
+</div>
+</div>
+
+</div>
+
+</div>
+<div class="hidden lg:flex justify-center">
+
+<div class="relative w-[520px] h-[520px]">
+
+<!-- Rings -->
+<div class="absolute inset-0 rounded-full border border-emerald-500/20"></div>
+<div class="absolute inset-10 rounded-full border border-emerald-500/15"></div>
+<div class="absolute inset-20 rounded-full border border-emerald-500/10"></div>
+
+<!-- Center -->
+<div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">
+
+<div class="w-52 h-52 rounded-full bg-emerald-500/10 border border-emerald-400 flex flex-col items-center justify-center text-center px-4">
+
+<h3 class="text-xl font-bold text-emerald-400">
+Privacy Assessment
+</h3>
+
+<p class="text-xs text-zinc-400 mt-2">
+Deliverables
+</p>
+
+</div>
+
+</div>
+
+<!-- TOP -->
+<div class="absolute left-1/2 top-0 -translate-x-1/2">
+<div class="cyber-node bg-[#0d1512] border border-emerald-900 rounded-xl px-4 py-3 w-44 text-center">
+<p class="text-emerald-400 text-sm font-semibold">Inventory</p>
+<p class="text-zinc-400 text-xs mt-1">Data Flow</p>
+</div>
+</div>
+
+<!-- LEFT -->
+<div class="absolute left-0 top-1/2 -translate-y-1/2">
+<div class="cyber-node bg-[#0d1512] border border-emerald-900 rounded-xl px-4 py-3 w-44 text-center">
+<p class="text-emerald-400 text-sm font-semibold">Gap Analysis</p>
+<p class="text-zinc-400 text-xs mt-1">DPDP & GDPR</p>
+</div>
+</div>
+
+<!-- RIGHT -->
+<div class="absolute right-0 top-1/2 -translate-y-1/2">
+<div class="cyber-node bg-[#0d1512] border border-emerald-900 rounded-xl px-4 py-3 w-44 text-center">
+<p class="text-emerald-400 text-sm font-semibold">Risk Map</p>
+<p class="text-zinc-400 text-xs mt-1">Cross Border</p>
+</div>
+</div>
+
+<!-- BOTTOM -->
+<div class="absolute left-1/2 bottom-0 -translate-x-1/2">
+<div class="cyber-node bg-[#0d1512] border border-emerald-900 rounded-xl px-4 py-3 w-44 text-center">
+<p class="text-emerald-400 text-sm font-semibold">Executive Report</p>
+<p class="text-zinc-400 text-xs mt-1">Board Ready</p>
+</div>
+</div>
+
+</div>
+
+</div>
   </div>
+  
+  
+    
+  </div>
+  
 </section>
 
 <!-- ===================== RISK REVERSAL ===================== -->
 <section class="border-y border-emerald-900/40 bg-emerald-950/10">
   <div class="max-w-4xl mx-auto px-6 lg:px-10 py-16 md:py-20 text-center">
-    <p class="font-mono text-xs uppercase tracking-[0.25em] text-emerald-400 mb-4">The Only Risk Is Waiting</p>
+    <p class="font-mono text-xs uppercase tracking-[0.25em] text-emerald-400 mb-4">WHY IT MATTERS</p>
     <h2 class="font-display text-2xl md:text-3xl font-medium text-white leading-snug">
-      If the scoping call doesn't surface at least one exposure you didn't already know about, it cost you thirty minutes. If it does, you now know before anyone else forces you to.
+      The biggest privacy risks are often the ones organizations don't know they have.
     </h2>
   </div>
+  <p class="mt-8 max-w-3xl mx-auto text-lg leading-relaxed text-zinc-400">
+Every organization believes its customer data is secure until an audit, an incident, or a regulatory inquiry proves otherwise. A proactive assessment helps you identify hidden risks early, prioritize improvements, and strengthen trust with customers, partners, and regulators.
+</p>
+<div class="mt-12 border border-emerald-800/40 bg-emerald-950/20 rounded-lg p-8 max-w-3xl mx-auto">
+    <p class="text-xl text-white font-medium leading-relaxed">
+        The value of an assessment isn't proving you're vulnerable.
+    </p>
+
+    <p class="mt-4 text-zinc-400 leading-relaxed">
+        It's giving your leadership team the confidence that the right controls are in place—or the clarity to fix what isn't.
+    </p>
+</div>
 </section>
 
 <!-- ===================== OBJECTION / FAQ ===================== -->
@@ -223,10 +675,10 @@
   <div class="relative max-w-3xl mx-auto px-6 lg:px-10 py-24 md:py-32 text-center">
     <p class="font-mono text-xs uppercase tracking-[0.25em] text-emerald-400 mb-4 flex items-center justify-center gap-2">
       <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 pulse-dot"></span>
-      Q3 2026 assessment capacity is limited to a small number of engagements
+      UNDERSTANDING DATA PRIVACY STARTS WITH VISIBILITY
     </p>
     <h2 class="font-display text-3xl md:text-5xl font-medium text-white leading-tight">
-      Know your exposure before the Board does it for you.
+      Understand Your Data Privacy Risks Before They Become Business Risks.
     </h2>
     <p class="mt-6 text-zinc-400 text-base leading-relaxed max-w-xl mx-auto">
       A 30-minute scoping call with a founder-level consultant. We review your current footprint, name your top three regulatory risks, and tell you honestly whether a full assessment is worth your time.
